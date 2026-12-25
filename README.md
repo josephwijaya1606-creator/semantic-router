@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="website/static/img/artworks/vllm-sr-logo.dark.png" alt="vLLM Semantic Router" width="50%"/>
+<img src="website/static/img/artworks/vllm-sr-logo.dark.png" alt="vLLM Semantic Router" width="80%"/>
 
 <p>An open, programmable <strong>decision layer</strong> for models and compute.</p>
 
